@@ -12,6 +12,6 @@ import java.util.List;
 @Repository
 public interface OrderRepository extends MongoRepository<Order, ObjectId> {
 
-    @Query(value = "{'userId': ?0")
+    @Query(value = "{'userId': ?0}")
     List<Order> findOrdersByUserId(ObjectId userId);
 }
